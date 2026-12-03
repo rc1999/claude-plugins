@@ -14,8 +14,25 @@ This plugin first shipped from `rc1999/vibe-apps-platform`, as `recall` and then
 | `/session-reviews:automate-me` | Turning your working habits into a personal `<handle>-mode` skill. Mines transcripts, asks you what it missed, and drafts the skill for your approval. |
 | `/session-reviews:reflect` | Mining the current chat for lessons that will last, each proposed as an edit to a skill the session used. Edits nothing before you approve. |
 | `/session-reviews:unslop` | Cutting AI tells from prose. `recall` writes its brief through it. |
+| `/session-reviews:list` | Open inbox items: permission prompts, questions, MCP elicitations, and idle waits. |
+| `/session-reviews:ack` | Clear inbox items by id, session id, or `all`. |
 
-Each skill sets `disable-model-invocation: true`, so it runs only when you type it.
+Each skill sets `disable-model-invocation: true`, so it runs only when you type it. `list` and `ack` read `scripts/inbox.py`. They are not part of the six-skill `npx skills add` set below; that set still installs together because those skills read each other.
+
+## Inbox
+
+Six hooks record Claude Code asks in `~/.claude/inbox.json` and clear them when the session moves on. Nothing here changes the other skills.
+
+| Hook | What it does |
+| --- | --- |
+| `PermissionRequest` | Records a tool permission prompt |
+| `Elicitation` | Records an MCP form or URL request |
+| `Notification` | Records away signals (`permission_prompt`, `idle_prompt`, elicitation dialogs, `agent_needs_input`, `quota_auto_resume_stale`). Completion types clear the matching item. Other types are ignored. |
+| `PreToolUse` | Records an `AskUserQuestion` wait, and clears earlier waits when the session advances |
+| `UserPromptSubmit` | Clears idle items when you type |
+| `SessionEnd` | Clears whatever is still open for that session |
+
+`/session-reviews:list` prints the open items. `/session-reviews:ack <id|session_id|all>` clears them. On macOS a new item can raise a desktop banner through `osascript`. Set `CLAUDE_INBOX_NOTIFY=0` to skip that. Resume the session that asked with `claude --resume <session_id>`.
 
 ## Install
 

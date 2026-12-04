@@ -9,7 +9,7 @@ Rafal's Claude Code plugin marketplace. Marketplace name: `rafal`.
 | `diagram` | Produce a diagram in the form its destination can actually render: hand-authored SVG (embedded in a page, or portable as a file), a Mermaid fence, or a PNG. Carries the format-choice table, the SVG craft that survives a theme change, the conversions between all three, and a render-and-look loop in a real browser. |
 | `mermaid` | Author Mermaid diagrams that render correctly the first time and read clearly. Verified templates per diagram type (flowchart, sequence, state, class, ER, gantt), readability and layout rules, the dark-background contrast fix, and a render-and-verify loop. |
 | `browser-test` | Browser-test a deployed web app behind an SSO login wall (Cloudflare Access, Google SSO, Okta). Reuses your already-authenticated Chrome session over raw Chrome DevTools Protocol with a zero-dependency driver (`rawcdp.cjs`). VERIFY/CHECK QA loop, hard assertions, report template. |
-| `session-reviews` | Review your Claude Code sessions from their transcripts. Six skills: `recall` (context across chats), `ketchup` (catch-up inside one chat), `session-pickup` (resume a prior session), `automate-me` (your habits as a personal mode skill), `reflect` (lessons from a chat as skill edits) and `unslop` (cut AI tells from prose). Ported from Lauren Tan's pstack. |
+| `session-reviews` | Review your Claude Code sessions from their transcripts. Six skills: `recall` (context across chats), `ketchup` (catch-up inside one chat), `session-pickup` (resume a prior session), `automate-me` (your habits as a personal mode skill), `reflect` (lessons from a chat as skill edits) and `unslop` (cut AI tells from prose). Ported from Lauren Tan's pstack. Hooks also collect permission prompts, questions, elicitations, and idle waits into `~/.claude/inbox.json`; `/session-reviews:list` and `/session-reviews:ack` show and clear them. |
 
 ## Install
 
@@ -101,7 +101,7 @@ After that, ask "browser test the deployed app at https://..." and the skill dri
 
 ### session-reviews
 
-No setup. Every skill runs only when you type it. `/session-reviews:recall` mines this workspace's transcripts under `~/.claude/projects/`, so it needs earlier sessions on the same machine. `/session-reviews:ketchup` and `/session-reviews:reflect` work on the current chat alone. Details, provenance and the upstream license are in `plugins/session-reviews/`.
+No setup. The review skills run only when you type them. `/session-reviews:recall` mines this workspace's transcripts under `~/.claude/projects/`, so it needs earlier sessions on the same machine. `/session-reviews:ketchup` and `/session-reviews:reflect` work on the current chat alone. Inbox hooks write permission prompts, questions, elicitations, and idle waits to `~/.claude/inbox.json` on their own; `/session-reviews:list` shows what is open and `/session-reviews:ack` clears it. Details, provenance and the upstream license are in `plugins/session-reviews/`.
 
 The skills also install without the plugin system:
 

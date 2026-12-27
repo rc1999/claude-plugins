@@ -51,7 +51,7 @@ A starter-pack row is an idea, not code to copy. Carry over the weed and the pri
 3. **Ask the user** whether the pull request was clear, the right size and worth it. Put what they say in the ledger.
 4. **Then the rest**, worst first, up to the limit.
 
-Leave formal models, the text trial and the weekly pass until a first guard has landed.
+Leave formal models, the text trial, the score and the weekly pass until a first guard has landed.
 
 With many live cases, use a baseline that can only shrink, so nobody else's work is blocked on the day the guard arrives. Tell the team in the pull request what will now fail and how to fix it.
 

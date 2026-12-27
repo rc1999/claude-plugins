@@ -1,6 +1,6 @@
 # The text trial
 
-Finds out whether instructions for agents (root files, skills, rules, design docs) change the result. It costs many full agent runs, so estimate the price and get the user's yes first. It is worth it when always-loaded text is large. Below a few kilobytes, prune by judgment.
+Finds out whether instructions for agents (root files, skills, rules, design docs) change the result. It costs many full agent runs, so estimate the price and get the user's yes first. It is worth it when always-loaded text is large, and again when the project moves to a new model, which may no longer need rules written for the last one. Below a few kilobytes, prune by judgment.
 
 If the pstack `no-prose` skill is installed, follow it. Otherwise:
 

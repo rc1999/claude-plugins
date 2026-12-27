@@ -61,8 +61,8 @@
     {
       "name": "session-reviews",
       "source": "./plugins/session-reviews",
-      "description": "Review Claude Code sessions: rebuild context across chats (recall), catch up within one (ketchup), resume a prior session (session-pickup), and turn what the transcripts show into a personal mode skill (automate-me) or skill edits (reflect). Ported from Lauren Tan's pstack.",
-      "version": "1.1.0",
+      "description": "Review Claude Code sessions: rebuild context across chats (recall), catch up within one (ketchup), resume a prior session (session-pickup), turn what the transcripts show into a personal mode skill (automate-me) or skill edits (reflect), and make a repo's repeated mistakes impossible (gardening). Ported from Lauren Tan's pstack, except gardening.",
+      "version": "1.2.0",
       "author": {
         "name": "Rafal Czerniawski"
       },

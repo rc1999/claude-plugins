@@ -8,6 +8,7 @@ It holds what the code cannot show: the evidence, the rejections, and whether a 
 # Gardening ledger
 
 Read up to: <commit>, <date>
+Agreed: <who merges; pull requests per run; CI time; off limits; tests that stay>
 
 ## Guards
 | Weed | Seen in | Guard | Added | CI time | False alarms | Came back |

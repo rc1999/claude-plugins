@@ -10,13 +10,13 @@ Find the mistakes people and agents keep repeating in this repo, then make each 
 
 Pick the run from what the user typed:
 
-- **Full** (default): steps 1 to 8.
+- **Full** (default): steps 1 to 8. In a repo with no **ledger** ([its format](references/ledger.md)), this is the first run: read [adopting it](references/adopting.md) before step 1, and let it set the pace and the limits.
 - **Weekly**: [the weekly pass](references/weekly.md).
 - **Prune the instructions**: step 1, then [the text trial](references/text-trial.md).
 
 ## 1. Learn the repo
 
-Find the stack, the check commands, CI, the merge rules, what the root instructions forbid, and the **ledger** ([its format](references/ledger.md)), which holds what earlier runs fixed and rejected. Run every check once on a clean checkout, so a failure that was already there is not blamed on you.
+Find the stack, the check commands, CI, the merge rules, what the root instructions forbid, and the ledger, which holds what earlier runs fixed and rejected. Run every check once on a clean checkout, so a failure that was already there is not blamed on you.
 
 A guard that nothing runs is prose. With no CI, propose the smallest one that runs the existing checks, and stop until the user agrees.
 

@@ -41,7 +41,7 @@ Take the first that works:
 1. **Design**: the wrong thing can no longer be expressed, because one owner does it or two writes became one.
 2. **Type**: the wrong thing does not compile.
 3. **Lint**: the error names the fix.
-4. **Test**: it covers every case by walking a list the code already has, so a new case is covered without anyone remembering. Where the inputs are endless (parsing, permissions, dates, money), state what must always hold and generate the inputs. One property is rarely enough: a total that is always zero is never negative.
+4. **Test**: it covers every case by walking a list the code already has, so a new case is covered without anyone remembering. Where the inputs are endless (parsing, permissions, dates, money), state what must always hold and generate the inputs. Start where typed text is handed to another language, such as SQL, a shell or HTML. Once random inputs find a bug, keep a small fixed set that covers it, such as every ASCII character, so the test gives the same answer every time. One property is rarely enough: a total that is always zero is never negative.
 
 [The starter pack](references/starter-pack.md) lists guards that have worked elsewhere. Take one only for a weed this repo has.
 

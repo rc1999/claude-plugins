@@ -6,8 +6,9 @@ A small run that catches new weeds while they are young.
 2. Match each mistake against "Seen once". A second sighting is a weed. Add the rest to that list.
 3. Check the guards, as the ledger page says.
 4. Fix the one or two worst weeds by steps 3 to 7 of the skill. Open the pull requests and leave them for the user to merge, unless the user has allowed merging for this task.
-5. Do one chore where there is something to do: remove code nothing uses, or fix the cause of the test that failed most often without a code change. Its own pull request, with proof: the search that shows no caller, or the failure repeated and then gone.
-6. Move "read up to" forward, in one of the weeds' pull requests. With no weed, the ledger does not move: put anything seen once in the report, so the next pass reads that range again.
+5. Read the last scheduled CI run, which nobody waits for. A job that failed there is this week's chore: run it as [one mistake](one-mistake.md), and ask why no pull request caught it.
+6. Otherwise do one chore where there is something to do: remove code nothing uses, or fix the cause of the test that failed most often without a code change. Its own pull request, with proof: the search that shows no caller, or the failure repeated and then gone.
+7. Move "read up to" forward, in one of the weeds' pull requests. With no weed, the ledger does not move: put anything seen once in the report, so the next pass reads that range again.
 
 Report in five lines or fewer. When there is nothing, say so in one line.
 

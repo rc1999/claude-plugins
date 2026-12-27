@@ -10,10 +10,14 @@ It holds what the code cannot show: the evidence, the rejections, and whether a 
 Read up to: <commit>, <date>
 Agreed: <who merges; pull requests per run; CI time; off limits; tests that stay>
 
+## Score
+| Date, commit | Stopped | Own test only | Missed | Could not be put back |
+| --- | --- | --- | --- | --- |
+
 ## Guards
 | Weed | Seen in | Guard | Added | CI time | False alarms | Came back |
 | --- | --- | --- | --- | --- | --- | --- |
-| <mistake, in a few words> | <commits> | <kind and name> | <date, PR> | <seconds> | <count> | <no, or the commit> |
+| <mistake, in a few words> | <commits, or "session" and a date> | <kind and name> | <date, PR> | <seconds> | <count> | <no, or the commit> |
 
 ## Rejected
 | Idea | Why | Date |

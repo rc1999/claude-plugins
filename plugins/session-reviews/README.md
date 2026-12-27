@@ -14,7 +14,7 @@ This plugin first shipped from `rc1999/vibe-apps-platform`, as `recall` and then
 | `/session-reviews:automate-me` | Turning your working habits into a personal `<handle>-mode` skill. Mines transcripts, asks you what it missed, and drafts the skill for your approval. |
 | `/session-reviews:reflect` | Mining the current chat for lessons that will last, each proposed as an edit to a skill the session used. Edits nothing before you approve. |
 | `/session-reviews:unslop` | Cutting AI tells from prose. `recall` writes its brief through it. |
-| `/session-reviews:gardening` | Finding the mistakes a repo keeps repeating and making each impossible, one pull request each. Shows you the top five before it changes anything. `/session-reviews:gardening weekly` is a small pass over recent changes. The first run in a project follows [the adoption guide](skills/gardening/references/adopting.md). |
+| `/session-reviews:gardening` | Finding the mistakes a repo keeps repeating and making each impossible, one pull request each. Shows you the top five before it changes anything. `/session-reviews:gardening weekly` is a small pass over recent changes, `gardening this` fixes the mistake you just corrected and stops the next one, and `gardening score` counts how many past bugs the guards would stop. The first run in a project follows [the adoption guide](skills/gardening/references/adopting.md). |
 | `/session-reviews:list` | Open inbox items: permission prompts, questions, MCP elicitations, and idle waits. |
 | `/session-reviews:ack` | Clear inbox items by id, session id, or `all`. |
 

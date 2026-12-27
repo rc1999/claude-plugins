@@ -4,11 +4,13 @@ For the first run in a repo, when it has no ledger. The aim is one guard the tea
 
 ## Is it worth it here?
 
+Judge by the number of fixes, not by age: agents can fill two weeks with more repeats than a small team makes in a year. Count the fix commits and closed bugs, and read any lessons or post-mortems the repo keeps. Those are the richest evidence there is.
+
 | The project | Do |
 | --- | --- |
-| Months of history, fixes that repeat, tests and CI | The full skill |
-| History, but weak tests or no CI | Get the existing checks running in CI first. That is the first pull request |
-| New, or little history | Skip it. Take the few starter-pack guards that fit the stack, and start the ledger with "seen once" |
+| Dozens of fixes, some of them repeats, with tests and CI | The full skill |
+| The same, but weak tests or no CI | Get the existing checks running in CI first. That is the first pull request |
+| Few fixes so far, whatever its age | Skip it. Take the few starter-pack guards that fit the stack, and start the ledger with "seen once" |
 | A prototype that will be thrown away | Do nothing |
 | Several projects in one repository | One project at a time, each with its own ledger |
 | Someone else's or a shared repo | Ask its owner first. Send the list of weeds before any code |
